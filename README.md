@@ -1,20 +1,21 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Smart Government Scheme Finder
 
-# Run and deploy your AI Studio app
+A fast, lightweight, and AI-powered eligibility engine built with **React, TypeScript, and Vite**. This application provides a centralized platform for tracking, filtering, and discovering state-level welfare programs for **Andhra Pradesh** alongside critical Central Government initiatives.
 
-This contains everything you need to run your app locally.
+## 📌 Project Summary
+Navigating fragmented government portals to find welfare programs is an exhausting process due to complex parameters like income caps, caste criteria, and age limits. This portal replaces static text lookups with a dynamic manual input pipeline, using an optimized LLM backend to process eligibility checks instantly.
 
-View your app in AI Studio: https://ai.studio/apps/04bef709-cfde-45b4-b6e9-495f60bc2052
+## 🚀 Technical Stack
+* **Frontend:** React 18 & TypeScript
+* **Build Tool:** Vite
+* **Core Intelligence:** Google Generative AI SDK (Gemini Engine)
+* **Styling:** Tailwind CSS / Custom index CSS templates
 
-## Run Locally
+## 📦 How to Setup and Run Locally
 
-**Prerequisites:**  Node.js
+Follow these three simple steps to launch the application on your computer:
 
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+### 1. Install Dependencies
+Open your project terminal in VS Code and download the required Node.js packages:
+```bash
+npm install
