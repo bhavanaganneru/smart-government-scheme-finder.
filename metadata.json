@@ -1,0 +1,6 @@
+{
+  "name": "Smart Government Scheme Finder",
+  "description": "An expert eligibility engine for the Government of Andhra Pradesh State Welfare Schemes, matching citizen demographic profiles against state-level programs to verify 100% eligibility.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
